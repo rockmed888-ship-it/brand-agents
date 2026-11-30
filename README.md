@@ -17,7 +17,7 @@
 Double-click `index.html`, or:
 
 ```powershell
-cd "$env:USERPROFILE\OneDrive\Desktop\brandbyagent.com"
+cd "$env:USERPROFILE\OneDrive\Desktop\brandbyagents.com"
 Start-Process index.html
 ```
 
@@ -43,6 +43,19 @@ Live: https://brandbyagents.com
 GitHub Pages fallback: https://rockmed888-ship-it.github.io/brand-agents/
 
 ```powershell
-cd "$env:USERPROFILE\OneDrive\Desktop\brandbyagent.com"
+cd "$env:USERPROFILE\OneDrive\Desktop\brandbyagents.com"
 npx netlify-cli deploy --prod --dir .
 ```
+
+## Phone APKs
+
+The Android APKs are not kept in the git tree. Download them from this release:
+
+https://github.com/rockmed888-ship-it/brand-agents/releases/tag/apks-from-repo-2026-11-29
+
+- [BeeDee.apk](https://github.com/rockmed888-ship-it/brand-agents/releases/download/apks-from-repo-2026-11-29/BeeDee.apk)
+- [DD.apk](https://github.com/rockmed888-ship-it/brand-agents/releases/download/apks-from-repo-2026-11-29/DD.apk)
+
+The Windows installer stays on the earlier `click-1` release:
+
+https://github.com/rockmed888-ship-it/brand-agents/releases/tag/click-1

@@ -73,6 +73,21 @@
   to = "/try.html"
   status = 200
 
+
+# APKs were moved out of the git tree. Keep old /releases/*.apk URLs working.
+[[redirects]]
+  from = "/releases/DD.apk"
+  to = "https://github.com/rockmed888-ship-it/brand-agents/releases/download/apks-from-repo-2026-11-29/DD.apk"
+  status = 302
+  force = true
+
+[[redirects]]
+  from = "/releases/BeeDee.apk"
+  to = "https://github.com/rockmed888-ship-it/brand-agents/releases/download/apks-from-repo-2026-11-29/BeeDee.apk"
+  status = 302
+  force = true
+
+
 [[headers]]
   for = "/downloads/brain-install.ps1"
   [headers.values]

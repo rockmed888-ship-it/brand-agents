@@ -10,7 +10,7 @@ const AGENTS = [
     blurb: "Dark fox, orange scarf. On the phone the app is named DD.",
     sheet: "./assets/body/dd-spritesheet.webp",
     face: "./assets/body/patch-face.jpg",
-    getPhone: "https://rockmed888-ship-it.github.io/brand-agents/releases/DD.apk",
+    getPhone: "https://github.com/rockmed888-ship-it/brand-agents/releases/download/apks-from-repo-2026-11-29/DD.apk",
     phonePage: "dd.html",
     tasks: [
       { row: 0, frames: 6, line: "Watching the screen" },
@@ -28,7 +28,7 @@ const AGENTS = [
     blurb: "White fox, pink dress. On the phone the app is named BeeDee.",
     sheet: "./assets/body/beedee-spritesheet.webp",
     face: "./assets/body/beedee-face.webp",
-    getPhone: "https://rockmed888-ship-it.github.io/brand-agents/releases/BeeDee.apk",
+    getPhone: "https://github.com/rockmed888-ship-it/brand-agents/releases/download/apks-from-repo-2026-11-29/BeeDee.apk",
     phonePage: "beedee.html",
     tasks: [
       { row: 0, frames: 6, line: "Watching the screen" },

@@ -1,7 +1,7 @@
-# Brand Agents — Visual system (brandbyagent.com)
+# Brand Agents — Visual system (brandbyagents.com)
 
 **Business:** Brand Agents  
-**Domain:** brandbyagent.com only  
+**Domain:** brandbyagents.com only  
 
 ## Personality
 
@@ -48,7 +48,7 @@ Not floating cartoon holograms.
 ## Core framing
 
 **Category:** Virtual Desktop Assistants  
-**Business:** Brand Agents · **Domain:** brandbyagent.com  
+**Business:** Brand Agents · **Domain:** brandbyagents.com  
 
 **Hero foundation:** Virtual Desktop Assistants that take the hard work off your plate.
 

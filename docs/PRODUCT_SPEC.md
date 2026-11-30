@@ -3,10 +3,10 @@
 **Business name:** Brand Agents  
 **Product category:** Brand Agents (trainable virtual desktop agents)  
 **First agent:** Dale Ray  
-**Website domain only:** brandbyagent.com  
+**Website domain only:** brandbyagents.com  
 
 > The Brand Agents domain names were taken or too expensive.  
-> **brandbyagent.com** is the web address—not the business rename.
+> **brandbyagents.com** is the web address—not the business rename.
 
 Dale Ray desktop runtime is separate (`Desktop\DaleRay`) and is not modified by the website.
 
@@ -27,7 +27,7 @@ Brand Agents is a software company focused on AI-powered desktop agents.
 | Use | Don’t use as company name |
 |-----|---------------------------|
 | **Brand Agents** (business + product model) | Brandby |
-| **brandbyagent.com** (URL / email / hosting only) | Calling the company “Brandby Agent” |
+| **brandbyagents.com** (URL / email / hosting only) | Calling the company “Brandby Agent” |
 | Dale Ray (first character) | |
 
 ---

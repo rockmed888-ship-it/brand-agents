@@ -1,8 +1,8 @@
 (() => {
   const WIN =
     "https://github.com/rockmed888-ship-it/brand-agents/releases/download/click-1/DaleRaySetup.exe";
-  const PATCH_APK = "https://rockmed888-ship-it.github.io/brand-agents/releases/DD.apk";
-  const BEEDEE_APK = "https://rockmed888-ship-it.github.io/brand-agents/releases/BeeDee.apk";
+  const PATCH_APK = "https://github.com/rockmed888-ship-it/brand-agents/releases/download/apks-from-repo-2026-11-29/DD.apk";
+  const BEEDEE_APK = "https://github.com/rockmed888-ship-it/brand-agents/releases/download/apks-from-repo-2026-11-29/BeeDee.apk";
 
   const APPS = [
     {

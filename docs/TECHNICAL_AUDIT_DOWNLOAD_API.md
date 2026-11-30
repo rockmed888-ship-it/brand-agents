@@ -24,7 +24,7 @@ Brand Agents is **not production-ready for a stranger to Download → Install �
 
 ### What does not work
 - **Primary CTA “Download for Windows”** targets `href="#account"` — scroll to an account/plan card, **not a file**.
-- Live page text: *“Installer link activates after plan selection at launch.”* There is **no plan selection backend**, no account creation on the site, and **no installer binary** (.exe/.msi/.zip) in `brandbyagent.com` or `DaleRay` product trees (excluding Electron runtime under `node_modules`).
+- Live page text: *“Installer link activates after plan selection at launch.”* There is **no plan selection backend**, no account creation on the site, and **no installer binary** (.exe/.msi/.zip) in `brandbyagents.com` or `DaleRay` product trees (excluding Electron runtime under `node_modules`).
 - **No electron-builder / forge packaging** in `DaleRay/package.json` (only `"start": "electron ."`).
 - **No macOS build path.**
 - First-run flow described on the website (**risk ack → sequential OS permissions → autonomy → BYOK/managed → Trust Tutorial**) is **not implemented as a wizard** in Dale Ray UI. Current app: auto-full-power mode, auto-allow tools when ON, Ollama-centric; permission UI is not the commercial gate story.
@@ -155,7 +155,7 @@ Managed path never sees user key.
 ## G. Suggested Next Build Steps (Exact Sequence)
 
 1. **electron-builder** Windows zip/NSIS from `DaleRay`; upload as release; fix download.html CTA.
-2. Redeploy **brandbyagent.com** Netlify with real download URL.
+2. Redeploy **brandbyagents.com** Netlify with real download URL.
 3. Deploy **BrandAgents-Backend** to a public URL; set secrets; configure Stripe webhook.
 4. Implement Dale Ray **Settings** panel: mode + BYOK key fields + Managed login.
 5. Wire agent-loop model requests: if Managed → `POST {API}/v1/chat`; if BYOK → provider HTTP; if Local → Ollama (current).
